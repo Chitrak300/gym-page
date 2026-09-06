@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef, useCallback } from 'react'
+import { generateMembershipCard } from './utils/generateMembershipCard'
 
 // ===== DATA =====
 const PLANS = [
@@ -777,6 +778,8 @@ function JoinModal({ isOpen, onClose, preselectedPlan }) {
       setMembershipData({
         memberId,
         name: form.name.trim(),
+        phone: form.phone.replace(/\D/g, ''),
+        email: form.email.trim(),
         plan: planInfo.label,
         duration: `${months} Month${months > 1 ? 's' : ''}`,
         hasTrainer: trainer,
@@ -823,25 +826,7 @@ function JoinModal({ isOpen, onClose, preselectedPlan }) {
 
   const downloadCard = () => {
     if (!membershipData) return
-    const content = `╔══════════════════════════════════════╗
-║        IRONFORGE GYM                 ║
-║      DIGITAL MEMBERSHIP              ║
-╠══════════════════════════════════════╣
-║ Member Name:  ${membershipData.name.padEnd(24)}║
-║ Member ID:    ${membershipData.memberId.padEnd(24)}║
-║ Plan:         ${membershipData.plan.padEnd(24)}║
-║ Duration:     ${membershipData.duration.padEnd(24)}║
-║ Trainer:      ${(membershipData.hasTrainer ? 'Yes (' + membershipData.trainerDuration + ')' : 'No').padEnd(24)}║
-║ Total:        ${membershipData.totalAmount.padEnd(24)}║
-╠══════════════════════════════════════╣
-║ Payment:      PENDING                ║
-║ Membership:   PENDING                ║
-╚══════════════════════════════════════╝`
-    const blob = new Blob([content], { type: 'text/plain' })
-    const link = document.createElement('a')
-    link.download = `IronForge-${membershipData.memberId}.txt`
-    link.href = URL.createObjectURL(blob)
-    link.click()
+    generateMembershipCard(membershipData)
   }
 
   const trainerInfo = membershipData?.hasTrainer ? `Yes (${membershipData.trainerDuration})` : 'No'
