@@ -96,6 +96,12 @@ img { max-width: 100%; }
 
 .btn-full { width: 100%; }
 
+/* Custom focus ring — replaces default blue outline on button click */
+.btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--accent-glow);
+}
+
 /* ===== SECTION HEADERS ===== */
 .section-header {
   text-align: center;

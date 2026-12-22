@@ -237,7 +237,7 @@ function drawCardBack(doc, data) {
   doc.setFont('helvetica', 'italic')
   doc.setFontSize(2.2)
   var impY = y + 3
-  doc.text('This digital membership card is issued by IronForge Gym.', 3, impY)
+  doc.text('This digital membership card is issued by SN Fitness.', 3, impY)
   doc.text('Please present your Member ID when contacting the gym.', 3, impY + 2.8)
 
   // === STATUS BOX ===
@@ -307,5 +307,5 @@ export async function generateMembershipCard(data) {
 
   // Save
   var safeName = data.memberId.replace(/[^a-zA-Z0-9-]/g, '')
-  doc.save('IronForge-Membership-' + safeName + '.pdf')
+  doc.save('SN Fitness-Membership-' + safeName + '.pdf')
 }

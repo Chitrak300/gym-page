@@ -138,7 +138,7 @@ function Navbar({ onOpenBooking, onOpenJoin }) {
     <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
       <div className="nav-container">
         <a href="#home" className="logo">
-          <span className="logo-icon"><DumbbellIcon /></span>IronForge
+          <span className="logo-icon"><DumbbellIcon /></span>SN Fitness
         </a>
         <ul className={`nav-links ${menuOpen ? 'open' : ''}`}>
           <li><a href="#home" onClick={closeMenu}>Home</a></li>
@@ -161,7 +161,7 @@ function Hero({ onOpenBooking }) {
     <section className="hero" id="home" style={{ backgroundImage: 'url(/images/hero-bg.jpg)', backgroundSize: 'cover', backgroundPosition: 'center' }}>
       <div className="hero-overlay" />
       <div className="container hero-content">
-        <p className="hero-tag">Welcome to IronForge Gym</p>
+        <p className="hero-tag">Welcome to SN Fitness</p>
         <h1 className="hero-title">Forge Your<br /><span className="accent">Best Self</span></h1>
         <p className="hero-sub">Transform your body and mind with world-class trainers, cutting-edge equipment, and a community that pushes you to be your best every single day.</p>
         <div className="hero-actions">
@@ -497,7 +497,7 @@ function Footer() {
     <footer className="footer">
       <div className="container footer-content">
         <div className="footer-brand">
-          <a href="#home" className="logo"><span className="logo-icon">⚙</span> IronForge</a>
+          <a href="#home" className="logo"><span className="logo-icon">⚙</span> SN Fitness</a>
           <p>Forging stronger bodies and minds since 2015. Your journey to peak fitness starts here.</p>
         </div>
         <div className="footer-links">
@@ -513,7 +513,7 @@ function Footer() {
           <p>📍 123 Fitness Ave, Gym City</p><p>📞 (555) 123-4567</p><p>✉️ info@ironforge.gym</p>
         </div>
       </div>
-      <div className="footer-bottom"><p>&copy; 2026 IronForge Gym. All rights reserved.</p></div>
+      <div className="footer-bottom"><p>&copy; 2026 SN Fitness. All rights reserved.</p></div>
     </footer>
   )
 }
@@ -838,7 +838,7 @@ function JoinModal({ isOpen, onClose, preselectedPlan }) {
       <div className="join-modal-content">
         <button className="join-modal-close" onClick={onClose} aria-label="Close">&times;</button>
         <div className="join-modal-header">
-          <h3>Join <span style={{ color: 'var(--accent)' }}>IronForge</span></h3>
+          <h3>Join <span style={{ color: 'var(--accent)' }}>SN Fitness</span></h3>
           <p>Start your fitness journey today</p>
         </div>
 
@@ -926,7 +926,7 @@ function JoinModal({ isOpen, onClose, preselectedPlan }) {
             <div className="membership-success-header">
               <div className="membership-success-emoji">🎉</div>
               <h3>Membership Request Submitted!</h3>
-              <p className="membership-welcome">Welcome to <strong>IronForge Gym</strong></p>
+              <p className="membership-welcome">Welcome to <strong>SN Fitness</strong></p>
             </div>
             <div className="membership-card" id="membershipCard">
               <div className="membership-card-inner">
@@ -985,7 +985,7 @@ function SocialFloat() {
   const [open, setOpen] = useState(false)
 
   const socials = [
-    { name: 'WhatsApp', color: '#25D366', icon: <svg viewBox="0 0 32 32" fill="white" width="22" height="22"><path d="M16.004 0h-.008C7.174 0 0 7.176 0 16c0 3.5 1.132 6.744 3.054 9.378L1.054 31.25l6.14-1.982A15.91 15.91 0 0016.004 32C24.826 32 32 24.822 32 16S24.826 0 16.004 0zm9.316 22.602c-.39 1.098-1.93 2.01-3.15 2.27-.834.178-1.922.32-5.6-1.204-4.696-1.95-7.71-6.736-7.94-7.05-.224-.314-1.86-2.478-1.86-4.726 0-2.248 1.182-3.348 1.604-3.81.39-.428.934-.54 1.242-.54.31 0 .618.004.89.016.286.012.668-.108 1.04.794.39.95 1.334 3.246 1.45 3.484.116.238.194.514.038.828-.156.314-.234.51-.468.786-.234.276-.492.616-.702.828-.234.238-.478.494-.204.962.274.468 1.218 2.01 2.612 3.256 1.794 1.6 3.304 2.096 3.772 2.33.468.234.742.194 1.016-.118.274-.312 1.16-1.35 1.474-1.818.312-.468.626-.39 1.056-.234.434.156 2.744 1.294 3.216 1.53.468.238.78.354.896.55.116.196.116 1.142-.274 2.24z"/></svg>, url: 'https://wa.me/919876543210?text=Hi%20IronForge%20Gym!' },
+    { name: 'WhatsApp', color: '#25D366', icon: <svg viewBox="0 0 32 32" fill="white" width="22" height="22"><path d="M16.004 0h-.008C7.174 0 0 7.176 0 16c0 3.5 1.132 6.744 3.054 9.378L1.054 31.25l6.14-1.982A15.91 15.91 0 0016.004 32C24.826 32 32 24.822 32 16S24.826 0 16.004 0zm9.316 22.602c-.39 1.098-1.93 2.01-3.15 2.27-.834.178-1.922.32-5.6-1.204-4.696-1.95-7.71-6.736-7.94-7.05-.224-.314-1.86-2.478-1.86-4.726 0-2.248 1.182-3.348 1.604-3.81.39-.428.934-.54 1.242-.54.31 0 .618.004.89.016.286.012.668-.108 1.04.794.39.95 1.334 3.246 1.45 3.484.116.238.194.514.038.828-.156.314-.234.51-.468.786-.234.276-.492.616-.702.828-.234.238-.478.494-.204.962.274.468 1.218 2.01 2.612 3.256 1.794 1.6 3.304 2.096 3.772 2.33.468.234.742.194 1.016-.118.274-.312 1.16-1.35 1.474-1.818.312-.468.626-.39 1.056-.234.434.156 2.744 1.294 3.216 1.53.468.238.78.354.896.55.116.196.116 1.142-.274 2.24z"/></svg>, url: 'https://wa.me/919876543210?text=Hi%20SN Fitness%20Gym!' },
     { name: 'Instagram', color: '#E4405F', icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>, url: '#' },
     { name: 'Facebook', color: '#1877F2', icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>, url: '#' },
     { name: 'Call Us', color: '#e63946', icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>, url: 'tel:+919876543210' },
